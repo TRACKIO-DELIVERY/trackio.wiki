@@ -1,0 +1,17 @@
+# 🏍 TRACKIO - Gerenciamento de pedidos e rastreamento de entregas
+
+##  Sobre o sistema
+O Track.IO fornece a integração de um sistema de pedidos para o seu negócio. Com uma aplicação móvel disponibilizada para entregadores, fornecendo para clientes via email, a  localização em tempo real do andamento da entrega.
+
+## Casos de uso
+![TRACKPREE22](https://github.com/user-attachments/assets/a32d30ca-13ee-4226-8a3c-8ad5853566eb)
+
+## Modelo lógico
+https://drive.google.com/file/d/1YGare2Xm7YBCXXfFWwICk29Ey_lofeTD/view
+
+## Documento de requisitos
+Botar aqui
+
+## Representação da arquitetura de software
+
+## Auditoria e Logging
