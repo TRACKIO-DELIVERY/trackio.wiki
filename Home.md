@@ -10,8 +10,9 @@ O Track.IO fornece a integração de um sistema de pedidos para o seu negócio. 
 https://drive.google.com/file/d/1YGare2Xm7YBCXXfFWwICk29Ey_lofeTD/view
 
 ## Documento de requisitos
-Botar aqui
 
 ## Representação da arquitetura de software
+
+![Projeto Integrador 2025-Page-3 (1)](https://github.com/user-attachments/assets/75a094bc-0a18-4455-8dbd-fb6b988d4738)
 
 ## Auditoria e Logging
