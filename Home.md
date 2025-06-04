@@ -10,6 +10,7 @@ O Track.IO fornece a integração de um sistema de pedidos para o seu negócio. 
 https://drive.google.com/file/d/1YGare2Xm7YBCXXfFWwICk29Ey_lofeTD/view
 
 ## Documento de requisitos
+[Verifique no link](https://github.com/TRACKIO-DELIVERY/order-service/wiki/Requisitos-do-Sistema)
 
 ## Representação da arquitetura de software
 
