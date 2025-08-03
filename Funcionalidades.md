@@ -1,6 +1,4 @@
-# Conheça as funcionalidades
-
-### Perfis de usuário
+## Perfis de usuário
 
 <b style="font-weight:normal;" id="docs-internal-guid-1ddba6f6-7fff-aeed-37bc-f37a16369d52"><div dir="ltr" style="margin-left:0pt;" align="left">
 Perfil | Função  
