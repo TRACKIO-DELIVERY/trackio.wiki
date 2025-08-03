@@ -1,10 +1,15 @@
-# 🏍 TRACKIO - Gerenciamento de pedidos e rastreamento de entregas
+# 🏍 TackIO - Gerenciamento de pedidos e rastreamento de entregas para delivery regional e local!
+
+## Motivações
+Ter acesso a opções de previsibilidade e transparência em serviços de delivery traz uma melhor experiencia para os usuários, fornecer um monitoramento das suas encomendas mais detalhado pode dizer se o pedido vai demorar muito, se ainda esta longe, se houve um imprevisto ou se já esta na porta de casa! 
+
+Apesar de serviços como o IFOOD oferecer estratégias de monitoramento de encomendas, ele não é tão difundido em pequenas regiões, em especial as cidades pequenas que contam com serviços de delivery locais.
+
+Pensando nisso, o TrackIO é uma solução para serviços de delivery local que fornece integração e rastreamento de pedidos em tempo real.
 
 ##  Sobre o sistema
-O Track.IO fornece a integração de um sistema de pedidos para o seu negócio. Com uma aplicação móvel disponibilizada para entregadores, fornecendo para clientes via email, a  localização em tempo real do andamento da entrega.
+O TrackIO fornece a integração de um sistema de pedidos para o seu negócio de delivery, seja de comida, suprimentos, mercado, etc. Ele oferece uma aplicação mobile para os entregadores, que os permite se cadastras, escolher pedidos e iniciar a rota deles. Além disso, oferecemos para seus clientes, um mapa com todo o rastreamento da encomenda em tempo real, via email! Super fácil de ver!
 
-## Casos de uso
-![TRACKPREE22](https://github.com/user-attachments/assets/a32d30ca-13ee-4226-8a3c-8ad5853566eb)
 
 ## Modelo lógico
 https://drive.google.com/file/d/1YGare2Xm7YBCXXfFWwICk29Ey_lofeTD/view
