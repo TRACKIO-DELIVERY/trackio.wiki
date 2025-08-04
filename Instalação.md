@@ -4,18 +4,18 @@
 - [Docker](https://www.docker.com/)
 - [Docker Compose](https://docs.docker.com/compose/)
 
-1. Clone o repositório 
+## 1. Clone o repositório 
 ```
 git clone https://github.com/TRACKIO-DELIVERY/order-service.git
 cd order-service
 ```
 
-2. Certifique de que possui toda das variáveis corretas no `.env`
+## 2. Certifique de que possui toda das variáveis corretas no `.env`
 
 ```
 
 ```
-3. Faça build e suba os serviços
+## 3. Faça build e suba os serviços
 ```
 docker compose -f docker-compose.local.yml up --build
 ```
@@ -26,13 +26,13 @@ docker compose -f docker-compose.local.yml up --build
 - [Docker](https://www.docker.com/)
 - [Docker Compose](https://docs.docker.com/compose/)
 
-1. Clone o repositório 
+## 1. Clone o repositório 
 ```
 git clone https://TRACKIO-DELIVERY/tracking-service.git
 cd tracking-service
 ```
 
-2. Certifique de que possui toda das variáveis corretas no `.env`
+## 2. Certifique de que possui toda das variáveis corretas no `.env`
 
 ```
 PORT = 3000
@@ -46,15 +46,53 @@ POSTGRES_DB=
 POSTGRES_USER=
 POSTGRES_PASSWORD=
 ```
-3. Faça build e suba os serviços
+## 3. Faça build e suba os serviços
 ```
 docker compose up --build
 ```
 
 # Instalação do app
 
-## Usando android studio
+## Requisitos
 
-## Usando depuração via USB
+- Tenha uma conta na EAS
+
+## 1. Clone o repositório e instale as dependências
+```
+git clone https://TRACKIO-DELIVERY/tracking-service.git
+cd tracking-service
+```
+
+## 2. Instale a cli da EAS e faça login
+```
+npm install -g eas-cli
+eas login
+```
+Importante! Confira se o projeto tem o arquivo eas.json
 
 -- colocar a chave privada no android settings
+
+## 3. Escolha como vai buildar e rodar (Android studio ou usando o próprio dispositivo}**
+
+### Usando android studio
+
+- Instale o android e studio e coloque `ANDROID_HOME` nas variáveis de ambiente do computador
+- Instale o JAVA JDK 17 ou mais, e coloque `JAVA_HOME` nas variáveis de ambiente do computador
+
+### Usando o dispositivo com depuração via USB  
+
+- Acesse as configurações de desenvolvedor do celular e permita depuração via USB
+
+## 4. Escolha se quer buildar localmente ou remotamente
+
+### Build local
+São essenciais para o desenvolvimento, mas certifique de ter o ambiente configurado, e siga os passos:
+- Rode `npx expo prebuild` para gerar os arquivos nativas `android` e `ios`
+- Rode `npx expo run:android ou ios` para buildar o app no emulador ou dispostivo conectado. Esse comando faz o build a em seguida abre no dispositivo especificado (Use esse comando sempre que adicionar uma nova lib ou configuração nativa, pois é preciso gerar uma nova build para não sofrer conflitos)
+- Se já tem a build, e fez apenas mudanças no javascript/typescrit, use o comando: `npx expo start --dev-client`. Ele verifica se já tem uma build instalada e a executa.
+
+### Build remota
+Se não quiser configurar ambiente na sua máquina, use builds remotas na nuvem EAS (Expo Application Services). Certifique de ter a cli instalada globalmente e logado via terminal.
+
+- Rode `eas build --platform android --profile development`
+- Acesse o dashboard na EAS e instale a build gerada
