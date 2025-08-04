@@ -21,4 +21,4 @@ Nosso sistema busca utilizar estratégias de microsserviços:
 <img width="2000" height="1600" alt="image" src="https://github.com/user-attachments/assets/f6d434eb-ffb7-4b63-b989-2acc4b78813a" />
 
 ## C3 (Tracking service)
-<img width="2000" height="1600" alt="image" src="https://github.com/user-attachments/assets/5d42976d-7010-46c5-90a0-d0fecffc2c50" />
+<img width="2000" height="1400" alt="image" src="https://github.com/user-attachments/assets/5d42976d-7010-46c5-90a0-d0fecffc2c50" />
