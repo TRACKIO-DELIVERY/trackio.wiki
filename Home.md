@@ -1,4 +1,16 @@
-# 🏍 TackIO - Gerenciamento de pedidos e rastreamento de entregas para delivery regional e local!
+# 📚 TrackIO Wiki
+
+Bem-vindo à documentação do projeto **TrackIO**!
+
+## 🧭 Índice
+
+- [Visão geral](./Visao-Geral.md)
+- [Arquitetura](./Arquitetura.md)
+- [Ambiente de desenvolvimento](./Ambiente.md)
+- [Deploy](./Deploy.md)
+- [Serviços](./Servicos.md)
+- [Auditoria e Logging](./Auditoria e logging.md)
+
 
 ## Motivações
 Ter acesso a opções de previsibilidade e transparência em serviços de delivery traz uma melhor experiencia para os usuários, fornecer um monitoramento das suas encomendas mais detalhado pode dizer se o pedido vai demorar muito, se ainda esta longe, se houve um imprevisto ou se já esta na porta de casa! 
