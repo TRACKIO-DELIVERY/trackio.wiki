@@ -8,8 +8,7 @@ Nosso sistema busca utilizar estratégias de microsserviços:
 - Mapa web: `HTML` `Javascript`
 
 ## Visão geral
-<img width="2000" height="500" alt="image" src="https://github.com/user-attachments/assets/6070ba25-0143-427d-9e17-9ef7f132155e" />
-
+<img width="2000" height="600" alt="image" src="https://github.com/user-attachments/assets/72f2ee97-93c4-4f52-8252-017d93b89feb" />
 
 ## C1
 <img width="2000" height="700" alt="image" src="https://github.com/user-attachments/assets/69d21fc8-cbbd-4955-bea1-f1188c9668e2" />
