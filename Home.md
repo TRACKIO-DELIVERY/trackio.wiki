@@ -4,12 +4,12 @@ Bem-vindo à documentação do projeto **TrackIO**!
 
 ## 🧭 Índice
 
-- [Visão geral](./Visao-Geral.md)
-- [Arquitetura](./Arquitetura.md)
-- [Ambiente de desenvolvimento](./Ambiente.md)
+- [Visão geral](./Visao-Geral)
+- [Arquitetura](./Arquitetura)
+- [Ambiente de desenvolvimento](./Ambiente)
 - [Deploy](./Deploy.md)
 - [Serviços](./Servicos.md)
-- [Auditoria e Logging](./Auditoria e logging.md)
+- [Auditoria e Logging](./Auditoria e logging)
 
 
 ## Motivações
