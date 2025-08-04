@@ -18,8 +18,8 @@ tendo feito a doc aq precisa colocar na wiki ? pegutnar  a thiago jaja
 Esse serviço foi projetado para fornecer a visualização do trajeto do rastreamento de cada pedido. Ele recebe quais pedidos foram aceitos, estão em rota ou entregues, e se comunica com o Order service através de filas de mensageria para enviar os dados necessários.
 
 ## Tecnologias
-- Node js 
-- Express
+- Node js e Express
+- Websockets com Socket.IO
 - Postgres
 - Google Maps e Google directions
 - Docker
