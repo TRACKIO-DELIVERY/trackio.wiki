@@ -10,13 +10,21 @@
 ```
 git clone https://TRACKIO-DELIVERY/tracking-service.git
 cd tracking-service
-
 ```
 
 2. Certifique de que possui toda das variáveis corretas no `.env`
 
 ```
+PORT = 3000
+RABBITMQ_URL = ''
 
+JWT_SECRET=
+
+POSTGRES_HOST=
+POSTGRES_PORT=
+POSTGRES_DB=
+POSTGRES_USER=
+POSTGRES_PASSWORD=
 ```
 3. Faça build e suba os serviços
 ```
