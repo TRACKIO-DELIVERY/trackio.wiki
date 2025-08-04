@@ -72,7 +72,7 @@ Importante! Confira se o projeto tem o arquivo eas.json
 
 -- colocar a chave privada no android settings
 
-## 3. Escolha como vai buildar e rodar (Android studio ou usando o próprio dispositivo}**
+## 3. Escolha como vai buildar e rodar (Android studio ou usando o próprio dispositivo)
 
 ### Usando android studio
 
