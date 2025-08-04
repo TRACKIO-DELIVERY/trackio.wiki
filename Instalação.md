@@ -1,17 +1,19 @@
 # Instalação do order service
+
 ### Requisitos
 - [Docker](https://www.docker.com/)
 - [Docker Compose](https://docs.docker.com/compose/)
 
 1. Clone o repositório 
 ```
-git clone [https://github.com/TRACKIO-DELIVERY/order-service.git](https://github.com/TRACKIO-DELIVERY/order-service.git)
-cd tracking-service
+git clone https://github.com/TRACKIO-DELIVERY/order-service.git
+cd order-service
 ```
 
 2. Certifique de que possui toda das variáveis corretas no `.env`
 
 ```
+
 ```
 3. Faça build e suba os serviços
 ```
@@ -26,7 +28,7 @@ docker compose -f docker-compose.local.yml up --build
 
 1. Clone o repositório 
 ```
-git clone [https://TRACKIO-DELIVERY/tracking-service.git](https://github.com/TRACKIO-DELIVERY/tracking-service.git)
+git clone https://TRACKIO-DELIVERY/tracking-service.git
 cd tracking-service
 ```
 
