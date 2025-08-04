@@ -10,7 +10,7 @@ Pensando nisso, o TrackIO é uma solução para serviços de delivery local que 
 ##  Sobre o sistema
 O TrackIO fornece a integração de um sistema de pedidos para o seu negócio de delivery, seja de comida, suprimentos, mercado, etc. Ele oferece uma aplicação mobile para os entregadores, que os permite se cadastras, escolher pedidos e iniciar a rota deles. Além disso, oferecemos para seus clientes, um mapa com todo o rastreamento da encomenda em tempo real, via email! Super fácil de ver!
 
-<b style="font-weight:normal;" id="docs-internal-guid-3ea54eb6-7fff-08d1-03c3-66c0e1b1f938"><br /><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:decimal;font-size:15pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;margin-left: -21.82677165354331pt;" aria-level="1"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;" role="presentation"><span style="font-size:15pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Informações gerais</span></p></li></ol><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+<b style="font-weight:normal;" id="docs-internal-guid-3ea54eb6-7fff-08d1-03c3-66c0e1b1f938"><div dir="ltr" style="margin-left:0pt;" align="left">
 Item | Descrição
 -- | --
 Projeto | Serviço de pedidos e rastreamento de entregas
