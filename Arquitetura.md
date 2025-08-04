@@ -18,9 +18,7 @@ Nosso sistema busca utilizar estratégias de microsserviços:
 
 
 ## C3 (Order service)
-<img width="2000" height="1500" alt="image" src="https://github.com/user-attachments/assets/d8ae7d45-daa0-4795-826a-45c060de2f97" />
+<img width="2000" height="1600" alt="image" src="https://github.com/user-attachments/assets/f6d434eb-ffb7-4b63-b989-2acc4b78813a" />
 
 ## C3 (Tracking service)
-<img width="2000" height="1300" alt="image" src="https://github.com/user-attachments/assets/956b453c-f358-42ba-a7c6-050f9b144425" />
-
-
+<img width="2000" height="1600" alt="image" src="https://github.com/user-attachments/assets/5d42976d-7010-46c5-90a0-d0fecffc2c50" />
