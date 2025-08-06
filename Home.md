@@ -9,4 +9,5 @@ Bem-vindo à documentação do projeto **TrackIO**!
 - [Ambiente de desenvolvimento](./Ambiente)
 - [Deploy](./Deploy.md)
 - [Serviços](./Servicos.md)
+- [Funcionalidades](./Funcionalidaes.md)
 - [Auditoria e Logging](./Auditoria-e-logging)
