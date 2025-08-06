@@ -8,6 +8,6 @@ Bem-vindo à documentação do projeto **TrackIO**!
 - [Arquitetura](./Arquitetura)
 - [Ambiente de desenvolvimento](./Ambiente)
 - [Deploy](./Deploy)
-- [Serviços](./Servicos)
+- [Serviços](./Serviços)
 - [Funcionalidades](./Funcionalidaes)
 - [Auditoria e Logging](./Auditoria-e-logging)
