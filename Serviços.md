@@ -11,7 +11,6 @@ Esse serviço foi projeto para autenticar empresas e receber seus pedidos para g
 - RabbitMQ
 
 - [Acesse a documentação do swagger aqui](https://trackio.amisahdev.com.br/api/docs)
-tendo feito a doc aq precisa colocar na wiki ? pegutnar  a thiago jaja
 
 # Tracking service
 
@@ -26,3 +25,108 @@ Esse serviço foi projetado para fornecer a visualização do trajeto do rastrea
 - RabbitMQ
 
 - [Acesse a documentação do swagger aqui](https://trackio.amisahdev.com.br/api/docs)
+
+## Endpoints
+
+### /track/map/:orderId
+Rota que serve um mapa estático para um pedido
+
+### /track/route-preview
+- Request body
+```
+{ "orderId:" "string"
+```
+- Reponse
+```
+{
+  "coords": {
+    "origin": {
+      "lat": 0,
+      "lng": 0
+    },
+    "destination": {
+      "lat": 0,
+      "lng": 0
+    }
+  }
+}
+```
+
+### /track/accept-route
+Informa ao servidor a rota que será rastreada no mapa
+
+- Request body
+```
+{ "orderId:" "string"
+```
+- Reponse
+```
+{
+  "message":"string"
+}
+```
+
+### /track/start-route
+Verifica se o pedido está realmente pronto, e retorna um boolean indicando pro aplicativo que ele pode emitir as localizações no socket
+- Request body
+```
+{ "orderId:" "string"
+```
+- Response
+```
+{
+  "message": "string",
+  "orderId": "string",
+  "canStartSendingLocation": boolean
+}
+```
+
+### /track/queue/accepted
+Envia para fila `accepted.orders.queue` do rabbitMQ
+- Request body
+```
+{ 
+   "order_id:" "string",
+   "delivery_person": "string",
+   "order_status": number,
+   "url":"string"
+
+}
+```
+- Response
+```
+{
+  "message": "string",
+}
+```
+### /track/queue/in-route
+Envia para fila `in_route.orders.queue` do rabbitMQ
+- Request body
+```
+{ 
+   "order_id:" "string",
+   "order_status": number,
+}
+```
+- Response
+```
+{
+  "message": "string",
+}
+```
+
+### /track/queue/finished
+Envia para fila `delivered.orders.queue` do rabbitMQ
+- Request body
+```
+{ 
+   "order_id:" "string",
+   "order_status": number,
+}
+```
+- Response
+```
+{
+  "message": "string",
+}
+```
