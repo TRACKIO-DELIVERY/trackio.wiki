@@ -20,7 +20,6 @@ Monitorar e registrar todas as alterações realizadas nas tabelas mencionadas, 
 
 Esse mecanismo é especialmente útil para:
 
-- Conformidade com normas de auditoria (LGPD, GDPR, etc.);
 - Detecção de alterações indevidas;
 - Rastreabilidade de ações em sistemas críticos.
 
