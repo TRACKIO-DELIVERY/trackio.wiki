@@ -12,11 +12,10 @@ Nosso sistema busca utilizar estratégias de microsserviços, com dois serviços
 <img width="2000" height="600" alt="image" src="https://github.com/user-attachments/assets/05352c0a-0538-4ac1-8f92-812406b7c0e4" />
 
 ## C1
-<img width="2000" height="700" alt="image" src="https://github.com/user-attachments/assets/69d21fc8-cbbd-4955-bea1-f1188c9668e2" />
+<img width="2000" height="1000" alt="image" src="https://github.com/user-attachments/assets/20824361-52c0-4a8d-9a89-36925d4e0476" />
 
 ## C2
-<img width="2000" height="1000" alt="image" src="https://github.com/user-attachments/assets/53e9e249-1980-429b-8de7-642199072b83" />
-
+<img width="2000" height="1000" alt="image" src="https://github.com/user-attachments/assets/d307e3cd-b8fd-4ecd-8492-dbedb87e83cd" />
 
 ## C3 (Order service)
 <img width="2000" height="1600" alt="image" src="https://github.com/user-attachments/assets/f6d434eb-ffb7-4b63-b989-2acc4b78813a" />
