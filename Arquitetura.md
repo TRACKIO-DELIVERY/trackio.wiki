@@ -1,9 +1,10 @@
 ## Arquitetura baseada em microsserviços
 
-Nosso sistema busca utilizar estratégias de microsserviços:
+Nosso sistema busca utilizar estratégias de microsserviços, com dois serviços principais que se comunicam atráves de mensageria:
 
 - Serviço de pedidos: `order-service` `Django` `Django rest framework`
 - Serviço de rastreamento: `tracking-service` `Node js` `Express`
+
 - Aplicação mobile: `React Native`
 - Mapa web: `HTML` `Javascript`
 
