@@ -1,8 +1,31 @@
-# Instalação do order service
-
 ### Requisitos
 - [Docker](https://www.docker.com/)
 - [Docker Compose](https://docs.docker.com/compose/)
+
+# Instalação do ambiente containerizado com os serviços
+Esse é um repo que reúne todos os serviços, com gerenciamento de rotas e throttling de requisições com Kong, monitoramento e logging.
+Para entender mais sobre essas ferramentas veja <a href="https://github.com/TRACKIO-DELIVERY/infra/">infra</a>
+
+## 1 - Clone o repositório
+```
+git clone --recurse-submodules https://github.com/TRACKIO-DELIVERY/trackio
+```
+
+> Utilize o arquivo `.env.template` e crie seu arquivo de gerenciamento de variáveis `.env`
+
+Para atualizar seu repo para a referência mais atual de cada submodulo
+```
+git submodule update --remote --merge
+```
+
+## 2 - Inicialize o projeto
+
+```
+docker-compose up -d --build
+```
+
+# Instalação do order service
+
 
 ## 1. Clone o repositório 
 ```
