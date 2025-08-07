@@ -10,12 +10,18 @@ git clone https://github.com/TRACKIO-DELIVERY/order-service.git
 cd order-service
 ```
 
-## 2. Certifique de que possui toda das variáveis corretas no `.env`
+## 2. Certifique de que possui toda das variáveis corretas no `.envs/.local/`. Substituindo o que for necessário.
 
+📂 .envs/.locals/.google
+```
+`GOOGLE_GEOCODE_API_KEY` = API Key Google
+`GOOGLE_CLIENT_ID_WEB` = CLIENT ID WEB APP
+`GOOGLE_CLIENT_ID_MOBILE`= CLIENT ID WEB APP  #especificamente utilizado pelo app para autenticação oAuth2
+`GOOGLE_SECRET_KEY` = CLIENT WEB SECRET
+`SOCIAL_PASSWORD_SECRET` = Senha utilizada para popular usuários com login social
 ```
 
-```
-## 3. Faça build e suba os serviços
+## 3. Faça build e inicialize o serviço e suas dependências
 ```
 docker compose -f docker-compose.local.yml up --build
 ```
